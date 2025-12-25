@@ -118,4 +118,4 @@ USE_TZ = True
 
 STATIC_URL = 'static/'
 
-AUTH_USER_MODEL = 'apps.accounts.user'
+AUTH_USER_MODEL = 'accounts.user'
